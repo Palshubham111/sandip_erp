@@ -34,7 +34,7 @@ function Home() {
     }
 
     try {
-      const response = await fetch(`http://localhost:5006/api/results/${prn}?dob=${dob}`);
+      const response = await fetch(`https://sandip-erp.vercel.app//api/results/${prn}?dob=${dob}`);
       const data = await response.json();
       
       if (response.ok) {

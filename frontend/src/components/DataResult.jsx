@@ -6,7 +6,7 @@ function DataResult() {
   const [results, setResults] = useState([]);
 
   useEffect(() => {
-    fetch('http://localhost:5006/api/results')
+    fetch('https://sandip-erp.vercel.app//api/results')
       .then(response => response.json())
       .then(data => setResults(data))
       .catch(error => console.error('Error:', error));
